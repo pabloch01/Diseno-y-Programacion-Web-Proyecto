@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CNEHK - Actualizar contraseña">
+    <title>Actualizar contraseña | CNEHK</title>
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body>
+    <div class="app-layout">
+        <!-- SIDEBAR -->
+        <aside class="sidebar" aria-label="Menú de navegación principal">
+            <div class="sidebar__logo">
+                <img src="../assets/logo.jpeg" alt="Logo CNEHK" class="sidebar__logo-img">
+                <span class="sidebar__logo-title">CNEHK</span>
+                <span class="sidebar__logo-subtitle">Gestión académica</span>
+            </div>
+
+            <nav class="sidebar__nav" aria-label="Navegación de recuperación de cuenta">
+                <ul class="sidebar__nav-list">
+                    <li class="sidebar__nav-item">
+                        <a href="identificarse.html">Identificarse</a>
+                    </li>
+                    <li class="sidebar__nav-item sidebar__nav-item--active">
+                        <a href="actualizar-contrasena.html" aria-current="page">Actualizar Contraseña</a>
+                    </li>
+                    <li class="sidebar__nav-item">
+                        <a href="restablecer-contrasena.html">Restablecer Contraseña</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar__user">
+                <div class="sidebar__user-avatar" aria-hidden="true">I</div>
+                <div class="sidebar__user-info">
+                    <span class="sidebar__user-name">Invitado</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- HEADER -->
+        <header class="header">
+            <h1 class="header__title">Inicio de Sesión</h1>
+            <div class="header__user">
+                <div class="header__user-avatar" aria-hidden="true">I</div>
+                <span class="header__user-label">Invitado</span>
+            </div>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content" id="main-content">
+            <h2 class="main-content__title">Actualizar contraseña</h2>
+
+            <form class="login-form" novalidate>
+                <div class="login-field login-field--primary">
+                    <svg class="login-field__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+                    <label class="login-field__label" for="input-email-actualizar">Usuario (Email)</label>
+                    <input type="email" id="input-email-actualizar" class="login-field__input" placeholder="nombre@correo.com" autocomplete="email">
+                    <span class="mensaje-error-campo" id="error-email-actualizar" data-error-de="email"></span>
+                </div>
+
+                <div class="login-field login-field--secondary">
+                    <svg class="login-field__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+                    <label class="login-field__label" for="input-password-actualizar">Nueva Contraseña</label>
+                    <input type="password" id="input-password-actualizar" class="login-field__input" placeholder="••••••••" autocomplete="new-password">
+                    <span class="mensaje-error-campo" id="error-password-actualizar" data-error-de="password"></span>
+                </div>
+
+                <div class="login-field login-field--secondary">
+                    <svg class="login-field__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+                    <label class="login-field__label" for="input-repite-actualizar">Repite Nueva Contraseña</label>
+                    <input type="password" id="input-repite-actualizar" class="login-field__input" placeholder="••••••••" autocomplete="new-password">
+                    <span class="mensaje-error-campo" id="error-repite-actualizar" data-error-de="repite"></span>
+                </div>
+
+                <div class="login-actions">
+                    <button type="button" id="btn-actualizar" class="btn-pill-icon btn-pill-icon--confirm" disabled>
+            Actualizar
+            <span class="btn-pill-icon__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"></circle>
+                <path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path>
+              </svg>
+            </span>
+          </button>
+                    <button type="button" id="btn-cancelar-actualizar" class="btn-pill-icon btn-pill-icon--cancel">
+            Cancelar
+            <span class="btn-pill-icon__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="8" r="4"></circle>
+                <path d="M2 21c0-4 3.5-6 7-6"></path>
+                <line x1="15" y1="10" x2="21" y2="16"></line>
+                <line x1="21" y1="10" x2="15" y2="16"></line>
+              </svg>
+            </span>
+          </button>
+                </div>
+
+                <img src="../assets/logo.jpeg" alt="Logo CNEHK" class="login-footer-logo">
+            </form>
+
+            <div id="contenedor-notificaciones" class="contenedor-notificaciones" aria-live="polite"></div>
+        </main>
+    </div>
+
+    <script src="../js/validaciones-login.js"></script>
+    <script src="../js/actualizar-contrasena.js"></script>
+</body>
+
+</html>

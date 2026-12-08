@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CNEHK - Inicio de sesión del sistema de gestión académica">
+    <title>Inicio de Sesión | CNEHK</title>
+    <link rel="stylesheet" href="Front End Hellen Keller/css/login.css">
+</head>
+
+<body>
+    <div class="app-layout">
+        <!-- SIDEBAR -->
+        <aside class="sidebar" aria-label="Menú de navegación principal">
+            <div class="sidebar__logo">
+                <img src="Front End Hellen Keller/assets/logo.jpeg" alt="Logo CNEHK" class="sidebar__logo-img">
+                <span class="sidebar__logo-title">CNEHK</span>
+                <span class="sidebar__logo-subtitle">Gestión académica</span>
+            </div>
+
+            <nav class="sidebar__nav" aria-label="Navegación de inicio de sesión">
+                <ul class="sidebar__nav-list">
+                    <li class="sidebar__nav-item sidebar__nav-item--active">
+                        <a href="Gestión Integral - Hellen Keller.html" aria-current="page">Inicio de Sesión</a>
+                    </li>
+                    <li class="sidebar__nav-item">
+                        <a href="Front End Hellen Keller/pantallas/registro.html">Registro<span class="sidebar__nav-item-subtitle">Crear Cuenta</span></a>
+                    </li>
+                    <li class="sidebar__nav-item">
+                        <a href="Front End Hellen Keller/pantallas/identificarse.html">Identificarse<span class="sidebar__nav-item-subtitle">Cuenta Existente</span></a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar__user">
+                <div class="sidebar__user-avatar" aria-hidden="true">I</div>
+                <div class="sidebar__user-info">
+                    <span class="sidebar__user-name">Invitado</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- HEADER -->
+        <header class="header">
+            <h1 class="header__title">Inicio de Sesión</h1>
+            <div class="header__user">
+                <div class="header__user-avatar" aria-hidden="true">I</div>
+                <span class="header__user-label">Invitado</span>
+            </div>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content" id="main-content">
+            <h2 class="main-content__title">Inicio de Sesión</h2>
+
+            <section class="auth-landing" aria-label="Opciones de acceso">
+                <img src="Front End Hellen Keller/assets/logo.jpeg" alt="Logo CNEHK - Centro Nacional de Educación Helen Keller" class="auth-landing__logo">
+
+                <div class="auth-options">
+                    <a href="Front End Hellen Keller/pantallas/registro.html" class="auth-option-card">
+                        <span class="auth-option-card__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"></circle>
+                <path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path>
+              </svg>
+            </span>
+                        <span class="auth-option-card__label">Registro</span>
+                        <span class="auth-option-card__title">Cuenta Nueva</span>
+                        <span class="auth-option-card__subtitle">Crear una cuenta nueva</span>
+                    </a>
+
+                    <a href="Front End Hellen Keller/pantallas/identificarse.html" class="auth-option-card auth-option-card--identificarse">
+                        <span class="auth-option-card__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"></circle>
+                <path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path>
+              </svg>
+            </span>
+                        <span class="auth-option-card__label">Identificarse</span>
+                        <span class="auth-option-card__title">Cuenta Existente</span>
+                        <span class="auth-option-card__subtitle">Ingresar usuario y contraseña</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
